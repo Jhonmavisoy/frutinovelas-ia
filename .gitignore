@@ -1,0 +1,7 @@
+*.mp4
+__pycache__/
+env/
+venv/
+.env
+.DS_Store
+Thumbs.db
